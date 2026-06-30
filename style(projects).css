@@ -1,0 +1,33 @@
+nav{
+    text-align: center;
+    background-color: rgb(109, 104, 104);
+    padding: 15px 20px;
+    position: sticky;
+    top: 3px;
+    border-radius: 15px;
+}
+
+nav ul{
+    padding: 5px;
+}
+nav a{
+    padding: 12px 30px;
+    text-decoration: none;
+    color: black;
+}
+
+nav a:hover{
+    padding: 15 px;
+    background-color: yellow;
+    font-weight: bolder;
+}
+
+nav li{
+    list-style: none;
+    font-size: larger;
+}
+
+#title{
+    text-align: center;
+}
+

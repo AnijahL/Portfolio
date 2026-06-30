@@ -1,0 +1,58 @@
+nav{
+    text-align: center;
+    background-color: #1c1c1a;
+    padding: 15px 20px;
+    position: sticky;
+    top: 3px;
+    border-radius: 15px;
+}
+
+nav ul{
+    padding: 5px;
+}
+nav a{
+    padding: 12px 30px;
+    text-decoration: none;
+    color: rgb(216, 5, 5);
+}
+
+nav a:hover{
+    padding: 15 px;
+    background-color: yellow;
+    font-weight: bolder;
+}
+
+nav li{
+    list-style: none;
+    font-size: larger;
+}
+
+#title{
+    text-align: center;
+    background-color: yellow;
+    color: rgb(242, 152, 42);
+    width: fit-content;
+    padding: 10px 40px;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%);
+
+}
+body{
+    background-color: #f4f1ea;
+    margin: 0;
+}
+
+#chat_button{
+    padding: 30px;
+    border-radius: 50px;
+    bottom: 30px;
+    right: 30px;
+    background-color: rgb(19, 18, 17);
+    position: fixed;
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+    
+}
+
