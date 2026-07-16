@@ -1,13 +1,14 @@
 nav{
     text-align: center;
-    background-color: #eadbb9;
+    background-color: rgb(234, 219, 185, 0.9);
     padding: 10px 20px;
     position: sticky;
-    top: 3px;
+    top: 1px;
     border-bottom-left-radius: 45px;
     border-bottom-right-radius: 45px;
     border: 2.5px solid black;
-    opacity: 0.9;
+    z-index: 800;
+
 }
 
 nav ul{
